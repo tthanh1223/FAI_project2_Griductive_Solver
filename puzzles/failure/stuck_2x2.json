@@ -1,0 +1,62 @@
+{
+  "id": "stuck_2x2",
+  "size": 2,
+  "revealed": [
+    "A1"
+  ],
+  "cells": [
+    {
+      "cell": "A1",
+      "name": "Alice",
+      "job": "Cook",
+      "status": "INNOCENT",
+      "clue": {
+        "type": "NONE",
+        "text": "-"
+      }
+    },
+    {
+      "cell": "B1",
+      "name": "Bob",
+      "job": "Nurse",
+      "status": "CRIMINAL",
+      "clue": {
+        "type": "NONE",
+        "text": "-"
+      }
+    },
+    {
+      "cell": "A2",
+      "name": "Cara",
+      "job": "Guard",
+      "status": "INNOCENT",
+      "clue": {
+        "type": "NONE",
+        "text": "-"
+      }
+    },
+    {
+      "cell": "B2",
+      "name": "Dan",
+      "job": "Pilot",
+      "status": "INNOCENT",
+      "clue": {
+        "type": "AND",
+        "parts": [
+          {
+            "type": "FACT",
+            "who": "B1",
+            "status": "CRIMINAL"
+          },
+          {
+            "type": "EXACTLY",
+            "k": 1,
+            "region": {
+              "kind": "all"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
